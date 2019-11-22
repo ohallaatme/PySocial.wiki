@@ -1,6 +1,6 @@
-Welcome to the PySocial wiki!
+# Welcome to the PySocial wiki!
 
-# Setting up rPi for Ubuntu
+## Setting up rPi for Ubuntu
 ### Image Disk
 - create OS image
 - before ejecting, add empty file to boot titles 'ssh'
@@ -19,4 +19,4 @@ for good measure enable SSH
 - sudo dpkg-reconfigure openssh-server
 - sudo systemctl status ssh
 
-# This should be good to go then install reddit according the wget
+### This should be good to go then install reddit according the wget
