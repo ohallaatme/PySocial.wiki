@@ -10,11 +10,11 @@
 (if all else fails > sudo apt-get install dconf-tools > gsettings set org.gnome.Vino require-encryption false)
 - sudo apt install xdrp (for mac access)
 
-for good measure enable SSH (openssh 6.7p1)
-- sudo apt install openssh-server
-- sudo systemctl status ssh  < Active: active(running) if there are any errors then do the next steps
-- sudo dpkg-reconfigure openssh-server
-- sudo systemctl status ssh
+for good measure enable SSH (openssh 6.7p1) (do we really need this?)
+- ~~sudo apt install openssh-server~~
+- ~~sudo systemctl status ssh  < Active: active(running) if there are any errors then do the next steps~~
+- ~~sudo dpkg-reconfigure openssh-server~~
+- ~~sudo systemctl status ssh~~
 
 ### This should be good to go then install reddit according the wget
 
